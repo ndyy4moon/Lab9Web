@@ -1,3 +1,4 @@
+
 # PRAKTIKUM 9 – PHP MODULAR
 ## Modularisasi Program, Function, Template, dan Routing
 
@@ -45,19 +46,19 @@ PHP menyediakan include dan require untuk memanggil serta menjalankan file PHP l
 
 Include digunakan untuk memasukkan file PHP lain ke dalam program. Jika file tidak ditemukan, PHP memberikan peringatan tetapi eksekusi program umumnya tetap berlanjut.
 
-![Uji Include](Lab9_php_modular/screenshot/uji-include.png)
+![Uji Include](screenshot/uji-include.png)
 
 ### 2. Pengujian Require Normal
 
 Require digunakan untuk memanggil file yang wajib tersedia. Jika file ditemukan, program berjalan sebagaimana mestinya.
 
-![Require Normal](Lab9_php_modular/screenshot/uji-require%20normal.png)
+![Require Normal](screenshot/uji-require%20normal.png)
 
 ### 3. Pengujian Require Error
 
 Jika file yang dipanggil menggunakan require tidak ditemukan, PHP menghasilkan error fatal dan menghentikan eksekusi program.
 
-![Require Error](Lab9_php_modular/screenshot/uji-require%20error.png)
+![Require Error](screenshot/uji-require%20error.png)
 
 ### Perbedaan Include dan Require
 
@@ -76,15 +77,15 @@ Template merupakan bagian antarmuka yang digunakan bersama oleh beberapa halaman
 
 ### 1. Template Home
 
-![Template Home](Lab9_php_modular/screenshot/template_home.png)
+![Template Home](screenshot/template_home.png)
 
 ### 2. Template Home Rapi
 
-![Template Home Rapi](Lab9_php_modular/screenshot/template_home%20rapih.png)
+![Template Home Rapi](screenshot/template_home%20rapih.png)
 
 ### 3. Template About
 
-![Template About](Lab9_php_modular/screenshot/template_about.png)
+![Template About](screenshot/template_about.png)
 
 ### Analisis Hasil
 
@@ -114,55 +115,55 @@ Function merupakan blok kode yang diberi nama dan dapat dipanggil ketika dibutuh
 
 Function tanpa parameter merupakan function yang tidak menerima nilai dari luar ketika dipanggil.
 
-![Fungsi Tanpa Parameter](Lab9_php_modular/screenshot/fungsi%20tanpa%20parameter.png)
+![Fungsi Tanpa Parameter](screenshot/fungsi%20tanpa%20parameter.png)
 
 ### 2. Function dengan Parameter
 
 Parameter digunakan untuk menerima nilai yang dikirim ketika function dipanggil sehingga function dapat digunakan dengan nilai yang berbeda.
 
-![Fungsi Parameter](Lab9_php_modular/screenshot/fungsi%20parameter.png)
+![Fungsi Parameter](screenshot/fungsi%20parameter.png)
 
 ### 3. Function dengan Return
 
 Return digunakan untuk mengembalikan nilai dari function kepada bagian program yang memanggilnya.
 
-![Fungsi Return](Lab9_php_modular/screenshot/fungsi%20return.png)
+![Fungsi Return](screenshot/fungsi%20return.png)
 
 ### 4. Type Declaration dan Nilai Default
 
 Type declaration digunakan untuk menentukan tipe data parameter atau nilai kembalian. Nilai default digunakan ketika argumen tidak diberikan saat function dipanggil.
 
-![Fungsi Type Default](Lab9_php_modular/screenshot/fungsi%20type%20default.png)
+![Fungsi Type Default](screenshot/fungsi%20type%20default.png)
 
 ### 5. Function Konversi Celcius
 
 Function konversi digunakan untuk mengubah suhu dari Celcius ke Fahrenheit menggunakan rumus konversi.
 
-![Fungsi Konversi Celcius](Lab9_php_modular/screenshot/fungsi%20konversi%20celcius.png)
+![Fungsi Konversi Celcius](screenshot/fungsi%20konversi%20celcius.png)
 
 ### 6. Function Status Nilai
 
 Function status nilai digunakan untuk menentukan predikat berdasarkan nilai yang diperoleh.
 
-![Fungsi Status Nilai](Lab9_php_modular/screenshot/fungsi%20status%20nilai.png)
+![Fungsi Status Nilai](screenshot/fungsi%20status%20nilai.png)
 
 ### 7. Function Total Belanja
 
 Function total belanja digunakan untuk menghitung total harga berdasarkan harga barang dan jumlah pembelian.
 
-![Fungsi Total Belanja](Lab9_php_modular/screenshot/fungsi%20total%20belanja.png)
+![Fungsi Total Belanja](screenshot/fungsi%20total%20belanja.png)
 
 ### 8. Helper Test
 
 Helper merupakan file yang berisi function umum agar dapat digunakan kembali pada halaman yang berbeda.
 
-![Helper Test](Lab9_php_modular/screenshot/helper-test.png)
+![Helper Test](screenshot/helper-test.png)
 
 ### 9. Helper Dua Halaman
 
 Function yang telah dibuat dapat dipanggil pada beberapa halaman tanpa perlu menulis ulang kode function tersebut.
 
-![Helper Dua Halaman](Lab9_php_modular/screenshot/helper%20dua%20halaman.png)
+![Helper Dua Halaman](screenshot/helper%20dua%20halaman.png)
 
 ---
 
@@ -211,19 +212,19 @@ Routing digunakan untuk menentukan halaman yang akan ditampilkan berdasarkan par
 
 ### 1. Routing Dashboard
 
-![Routing Dashboard](Lab9_php_modular/screenshot/routing_dashboard.png)
+![Routing Dashboard](screenshot/routing_dashboard.png)
 
 ### 2. Routing User List
 
-![Routing User List](Lab9_php_modular/screenshot/routing_user_list.png)
+![Routing User List](screenshot/routing_user_list.png)
 
 ### 3. Routing Tambah Data Pengguna
 
-![Routing Tambah Data Pengguna](Lab9_php_modular/screenshot/routing_tambah%20data%20pengguna.png)
+![Routing Tambah Data Pengguna](screenshot/routing_tambah%20data%20pengguna.png)
 
 ### 4. Routing 404
 
-![Routing 404](Lab9_php_modular/screenshot/routing_404.png)
+![Routing 404](screenshot/routing_404.png)
 
 ### Pengujian Router
 
@@ -231,31 +232,31 @@ Router diuji menggunakan berbagai parameter halaman untuk memastikan halaman yan
 
 #### Router Dashboard
 
-![Router Dashboard](Lab9_php_modular/screenshot/J3_router_dashboard.png)
+![Router Dashboard](screenshot/J3_router_dashboard.png)
 
 #### Router User List
 
-![Router User List](Lab9_php_modular/screenshot/J3_router_user_list.png)
+![Router User List](screenshot/J3_router_user_list.png)
 
 #### Router User Add
 
-![Router User Add](Lab9_php_modular/screenshot/J3_router_user_add.png)
+![Router User Add](screenshot/J3_router_user_add.png)
 
 #### Router User Edit
 
-![Router User Edit](Lab9_php_modular/screenshot/J3_router_user_edit.png)
+![Router User Edit](screenshot/J3_router_user_edit.png)
 
 #### Router User Delete
 
-![Router User Delete](Lab9_php_modular/screenshot/J3_router_user_delete.png)
+![Router User Delete](screenshot/J3_router_user_delete.png)
 
 #### Router Parameter Kosong
 
-![Router Parameter Kosong](Lab9_php_modular/screenshot/J3_router_parameter_kosong.png)
+![Router Parameter Kosong](screenshot/J3_router_parameter_kosong.png)
 
 #### Router 404
 
-![Router 404](Lab9_php_modular/screenshot/J3_router_404.png)
+![Router 404](screenshot/J3_router_404.png)
 
 ### Daftar Routing
 
@@ -310,25 +311,25 @@ Integrasi dilakukan dengan menerapkan modularisasi pada aplikasi CRUD dari prakt
 
 Menampilkan seluruh data yang tersedia pada database.
 
-![Integrasi CRUD List](Lab9_php_modular/screenshot/integrasi_crud_list.png)
+![Integrasi CRUD List](screenshot/integrasi_crud_list.png)
 
 ### 2. Integrasi CRUD Tambah
 
 Menambahkan data baru ke dalam database.
 
-![Integrasi CRUD Tambah](Lab9_php_modular/screenshot/integrasi_crud_tambah.png)
+![Integrasi CRUD Tambah](screenshot/integrasi_crud_tambah.png)
 
 ### 3. Integrasi CRUD Edit
 
 Mengubah data yang telah tersedia di database.
 
-![Integrasi CRUD Edit](Lab9_php_modular/screenshot/integrasi_crud_edit.png)
+![Integrasi CRUD Edit](screenshot/integrasi_crud_edit.png)
 
 ### 4. Integrasi CRUD Hapus
 
 Menghapus data dari database.
 
-![Integrasi CRUD Hapus](Lab9_php_modular/screenshot/integrasi_crud_hapus.png)
+![Integrasi CRUD Hapus](screenshot/integrasi_crud_hapus.png)
 
 ---
 
@@ -346,9 +347,9 @@ Kriteria:
 
 Dokumentasi:
 
-![Template Home](Lab9_php_modular/screenshot/template_home.png)
+![Template Home](screenshot/template_home.png)
 
-![Template About](Lab9_php_modular/screenshot/template_about.png)
+![Template About](screenshot/template_about.png)
 
 ### Latihan 2 – Library Function
 
@@ -366,13 +367,13 @@ Function yang dipelajari:
 
 Dokumentasi:
 
-![Helper Home](Lab9_php_modular/screenshot/J2_helper_home.png)
+![Helper Home](screenshot/J2_helper_home.png)
 
-![Helper About](Lab9_php_modular/screenshot/J2_helper_about.png)
+![Helper About](screenshot/J2_helper_about.png)
 
-![Helper Library](Lab9_php_modular/screenshot/J2_helper_library.png)
+![Helper Library](screenshot/J2_helper_library.png)
 
-![Pengujian Helper](Lab9_php_modular/screenshot/J2_pengujian_helper.png)
+![Pengujian Helper](screenshot/J2_pengujian_helper.png)
 
 ### Latihan 3 – Router Aman
 
@@ -386,17 +387,17 @@ Kriteria:
 
 Dokumentasi:
 
-![Router Dashboard](Lab9_php_modular/screenshot/J3_router_dashboard.png)
+![Router Dashboard](screenshot/J3_router_dashboard.png)
 
-![Router User List](Lab9_php_modular/screenshot/J3_router_user_list.png)
+![Router User List](screenshot/J3_router_user_list.png)
 
-![Router User Add](Lab9_php_modular/screenshot/J3_router_user_add.png)
+![Router User Add](screenshot/J3_router_user_add.png)
 
-![Router User Edit](Lab9_php_modular/screenshot/J3_router_user_edit.png)
+![Router User Edit](screenshot/J3_router_user_edit.png)
 
-![Router User Delete](Lab9_php_modular/screenshot/J3_router_user_delete.png)
+![Router User Delete](screenshot/J3_router_user_delete.png)
 
-![Router 404](Lab9_php_modular/screenshot/J3_router_404.png)
+![Router 404](screenshot/J3_router_404.png)
 
 ### Latihan 4 – Refactoring CRUD
 
@@ -411,13 +412,13 @@ Kriteria:
 
 Dokumentasi:
 
-![CRUD List](Lab9_php_modular/screenshot/J4_CRUD_list.png)
+![CRUD List](screenshot/J4_CRUD_list.png)
 
-![CRUD Add](Lab9_php_modular/screenshot/J4_CRUD_add.png)
+![CRUD Add](screenshot/J4_CRUD_add.png)
 
-![CRUD Edit](Lab9_php_modular/screenshot/J4_CRUD_edit.png)
+![CRUD Edit](screenshot/J4_CRUD_edit.png)
 
-![CRUD Delete](Lab9_php_modular/screenshot/J4_CRUD_delete.png)
+![CRUD Delete](screenshot/J4_CRUD_delete.png)
 
 ---
 
