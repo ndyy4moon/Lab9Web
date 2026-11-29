@@ -78,77 +78,77 @@ Router hanya memuat file yang ada di daftar rute (whitelist). Nilai `page` dari 
 
 Membuat `pesan.php` lalu memanggilnya dari `uji-include.php`. Setelah itu nama `pesan.php` diubah sementara untuk melihat bedanya. Dengan `include` muncul warning dan baris berikutnya tetap jalan, sedangkan dengan `require` muncul fatal error dan program langsung berhenti.
 
-![Uji include](screenshot/ujiinclude.png)
+![Uji include](screnshot/ujiinclude.png)
 
-![Uji require normal](screenshot/ujirequirenormal.png)
+![Uji require normal](screnshot/ujirequirenormal.png)
 
-![Uji require error](screenshot/ujirequireerror.png)
+![Uji require error](screnshot/ujirequireerror.png)
 
 ### 2. Template Layout
 
 Membuat `header.php` dan `footer.php`, lalu memanggilnya di setiap halaman dengan `require_once`. Semua halaman jadi punya header, navigasi, dan footer yang sama tanpa menyalin kode.
 
-![Template home](screenshot/template_home.png)
+![Template home](screnshot/template_home.png)
 
-![Template about](screenshot/template_about.png)
+![Template about](screnshot/template_about.png)
 
-![Template home setelah dirapikan](screenshot/template_homerapih.png)
+![Template home setelah dirapikan](screnshot/template_homerapih.png)
 
 ### 3. Function
 
 Mencoba function tanpa parameter, dengan parameter, dengan return, serta type declaration dan nilai default.
 
-![Function tanpa parameter](screenshot/fungsitanpaparameter.png)
+![Function tanpa parameter](screnshot/fungsitanpaparameter.png)
 
-![Function dengan parameter](screenshot/fungsiparameter.png)
+![Function dengan parameter](screnshot/fungsiparameter.png)
 
-![Function dengan return](screenshot/fungsireturn.png)
+![Function dengan return](screnshot/fungsireturn.png)
 
-![Type declaration dan default](screenshot/fungsitypedefault.png)
+![Type declaration dan default](screnshot/fungsitypedefault.png)
 
 Latihan function: konversi Celcius ke Fahrenheit, status nilai, dan total belanja.
 
-![Konversi Celcius](screenshot/fungsikonversicelcius.png)
+![Konversi Celcius](screnshot/fungsikonversicelcius.png)
 
-![Status nilai](screenshot/fungsistatusnilai.png)
+![Status nilai](screnshot/fungsistatusnilai.png)
 
-![Total belanja](screenshot/fungsitotalbelanja.png)
+![Total belanja](screnshot/fungsitotalbelanja.png)
 
 Semua function dipindahkan ke file helper dan dipanggil dari dua halaman berbeda.
 
-![Helper test](screenshot/helper-test.png)
+![Helper test](screnshot/helper-test.png)
 
-![Helper dua halaman](screenshot/helper%20dua%20halaman.png)
+![Helper dua halaman](screnshot/helper%20dua%20halaman.png)
 
 ### 4. Routing Sederhana
 
 Membuat `index.php` sebagai router. Halaman yang dibuka ditentukan oleh parameter `page`.
 
-![Dashboard](screenshot/dashboard.png)
+![Dashboard](screnshot/dashboard.png)
 
-![User list](screenshot/userlist.png)
+![User list](screnshot/userlist.png)
 
-![User add](screenshot/useradd.png)
+![User add](screnshot/useradd.png)
 
-![Routing dashboard](screenshot/routing_dashboard.png)
+![Routing dashboard](screnshot/routing_dashboard.png)
 
-![Routing user list](screenshot/routing_user_list.png)
+![Routing user list](screnshot/routing_user_list.png)
 
-![Routing tambah data pengguna](screenshot/routing_tambahdatapengguna.png)
+![Routing tambah data pengguna](screnshot/routing_tambahdatapengguna.png)
 
-![Routing 404](screenshot/routing_404.png)
+![Routing 404](screnshot/routing_404.png)
 
 ### 5. Integrasi dengan CRUD Praktikum Sebelumnya
 
 Koneksi database dipindahkan ke `config/database.php`, sedangkan halaman CRUD dipindahkan ke `modules/user/`. Semua halaman diakses lewat router.
 
-![Integrasi CRUD list](screenshot/integrasi_crud_list.png)
+![Integrasi CRUD list](screnshot/integrasi_crud_list.png)
 
-![Integrasi CRUD tambah](screenshot/integrasi_crud_tambah.png)
+![Integrasi CRUD tambah](screnshot/integrasi_crud_tambah.png)
 
-![Integrasi CRUD edit](screenshot/integrasi_crud_edit.png)
+![Integrasi CRUD edit](screnshot/integrasi_crud_edit.png)
 
-![Integrasi CRUD hapus](screenshot/integrasi_crud_hapus.png)
+![Integrasi CRUD hapus](screnshot/integrasi_crud_hapus.png)
 
 ## Latihan Terstruktur
 
@@ -156,43 +156,43 @@ Koneksi database dipindahkan ke `config/database.php`, sedangkan halaman CRUD di
 
 Membuat `helpers/functions.php` berisi `formatRupiah()`, `hitungDiskon()`, `validasiEmail()`, dan `ringkasTeks()`, lalu memakainya di halaman Home dan About.
 
-![Helper library](screenshot/J2_helper_library.png)
+![Helper library](screnshot/J2_helper_library.png)
 
-![Helper di home](screenshot/J2_helper_home.png)
+![Helper di home](screnshot/J2_helper_home.png)
 
-![Helper di about](screenshot/J2_helper_about.png)
+![Helper di about](screnshot/J2_helper_about.png)
 
-![Pengujian helper](screenshot/J2_pengujian_helper.png)
+![Pengujian helper](screnshot/J2_pengujian_helper.png)
 
 ### Latihan 3 - Router Aman
 
 Router dengan lima rute (dashboard, user/list, user/add, user/edit, user/delete) dan halaman 404 untuk rute yang tidak dikenal.
 
-![Router dashboard](screenshot/J3_router_dashboard.png)
+![Router dashboard](screnshot/J3_router_dashboard.png)
 
-![Router user list](screenshot/J3_router_user_list.png)
+![Router user list](screnshot/J3_router_user_list.png)
 
-![Router user add](screenshot/J3_router_user_add.png)
+![Router user add](screnshot/J3_router_user_add.png)
 
-![Router user edit](screenshot/J3_router_user_edit.png)
+![Router user edit](screnshot/J3_router_user_edit.png)
 
-![Router user delete](screenshot/J3_router_user_delete.png)
+![Router user delete](screnshot/J3_router_user_delete.png)
 
-![Router 404](screenshot/J3_router_404.png)
+![Router 404](screnshot/J3_router_404.png)
 
-![Router parameter kosong](screenshot/J3_router_parameter_kosong.png)
+![Router parameter kosong](screnshot/J3_router_parameter_kosong.png)
 
 ### Latihan 4 - Refactoring CRUD
 
 Aplikasi CRUD dirapikan mengikuti struktur folder modular. Semua operasi tetap berjalan dan semua tautan memakai routing.
 
-![CRUD list](screenshot/J4_CRUD_list.png)
+![CRUD list](screnshot/J4_CRUD_list.png)
 
-![CRUD add](screenshot/J4_CRUD_add.png)
+![CRUD add](screnshot/J4_CRUD_add.png)
 
-![CRUD edit](screenshot/J4_CRUD_edit.png)
+![CRUD edit](screnshot/J4_CRUD_edit.png)
 
-![CRUD delete](screenshot/J4_CRUD_delete.png)
+![CRUD delete](screnshot/J4_CRUD_delete.png)
 
 ## Kendala dan Solusi
 
